@@ -1,0 +1,20 @@
+{
+  "name": "no-ai-slop",
+  "id": "no-ai-slop",
+  "owner": { "name": "dberzan" },
+  "metadata": {
+    "description": "Vendored fork of petergyang/no-ai-slop, frozen at the vetted commit. Claude manifest added by dberzan; upstream ships a Codex manifest only.",
+    "version": "1.0.6"
+  },
+  "plugins": [
+    {
+      "name": "no-ai-slop",
+      "source": "./",
+      "description": "Edit drafts into sharper, more human writing while preserving the writer's voice, or detect AI-slop patterns without rewriting.",
+      "version": "1.0.6",
+      "author": { "name": "Peter Yang" },
+      "keywords": ["writing", "editing", "voice", "AI slop"],
+      "category": "writing"
+    }
+  ]
+}

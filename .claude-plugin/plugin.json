@@ -1,0 +1,9 @@
+{
+  "name": "no-ai-slop",
+  "description": "Edit drafts into sharper, more human writing while preserving the writer's voice, or detect AI-slop patterns without rewriting.",
+  "version": "1.0.6",
+  "author": { "name": "Peter Yang", "url": "https://creatoreconomy.so" },
+  "license": "MIT",
+  "keywords": ["writing", "editing", "voice", "AI slop"],
+  "skills": ["./skills/no-ai-slop"]
+}
